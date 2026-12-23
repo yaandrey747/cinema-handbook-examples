@@ -1,6 +1,6 @@
 # CinemaHandbook — portfolio code review (PRIVATE DRAFT)
 
-This local bundle is a selected commercial-project case, not a complete application or an independently runnable Compose app. Do not publish without confirmation of ownership/permission. No chat implementation, server, secrets, customer data, original Git history or production configuration is included. The original checkout is unchanged.
+This portfolio repository is a selected commercial-project case, not a complete application or an independently runnable Compose app. Selected excerpts are published with the portfolio owner’s confirmation; no general open-source license is asserted. No chat implementation, server, secrets, customer data, original Git history or production configuration is included. The original checkout is unchanged.
 
 ## Code map
 
